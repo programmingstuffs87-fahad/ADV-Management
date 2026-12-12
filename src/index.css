@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Crimson Pro', Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+:root {
+  --bg: #070c17;
+  --bg-sidebar: #0d1424;
+  --bg-card: #111d2e;
+  --bg-elevated: #162439;
+  --bg-hover: #1c2d45;
+  --border: rgba(255,255,255,0.07);
+  --border-medium: rgba(255,255,255,0.12);
+  --text: #e8f0fe;
+  --text-muted: #7c8ea6;
+  --text-faint: #4a5a72;
+  --blue: #3b82f6;
+  --blue-light: #60a5fa;
+  --blue-subtle: rgba(59,130,246,0.1);
+  --blue-subtle-hover: rgba(59,130,246,0.18);
+  --primary: #3b82f6;
+  --primary-hover: #2563eb;
+  --primary-subtle: rgba(59,130,246,0.1);
+  --primary-subtle-hover: rgba(59,130,246,0.18);
+  --violet: #7c3aed;
+  --violet-light: #a78bfa;
+  --violet-subtle: rgba(124,58,237,0.1);
+  --green: #10b981;
+  --green-subtle: rgba(16,185,129,0.1);
+  --amber: #f59e0b;
+  --amber-subtle: rgba(245,158,11,0.1);
+  --red: #ef4444;
+  --red-subtle: rgba(239,68,68,0.1);
+  --cyan: #06b6d4;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.12); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.22); }
+
+/* Transitions */
+* { transition-property: background-color, border-color, color, opacity, box-shadow; transition-duration: 150ms; }
+
+/* Input reset */
+input, textarea, select {
+  outline: none;
+  font-family: inherit;
+}
+
+/* Button reset */
+button { font-family: inherit; cursor: pointer; }
+
+/* Enterprise Global Styles */
+.btn-primary {
+  background-color: var(--primary) !important;
+  border-radius: 6px !important;
+  transition: all 0.2s ease !important;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1) !important;
+  text-shadow: 0 1px 1px rgba(0,0,0,0.1) !important;
+}
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--primary-hover) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.15) !important;
+}
+.btn-primary:active:not(:disabled) {
+  transform: translateY(0) !important;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1) !important;
+}
+
+.btn-secondary {
+  border-radius: 6px !important;
+  transition: all 0.2s ease !important;
+}
+.btn-secondary:hover:not(:disabled) {
+  background-color: var(--bg-elevated) !important;
+}
+
+.table-th {
+  font-size: 12px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  font-weight: 600 !important;
+  color: var(--text-muted) !important;
+  padding: 12px 16px !important;
+}
+
+.table-tr {
+  transition: background-color 0.15s ease !important;
+}
+.table-tr:hover {
+  background-color: rgba(255, 255, 255, 0.02) !important;
+}
+
+.form-input, .form-select, .form-textarea {
+  background-color: var(--bg) !important;
+  border: 1px solid var(--border-medium) !important;
+  border-radius: 6px !important;
+  color: var(--text) !important;
+  transition: all 0.2s ease !important;
+}
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+  border-color: var(--primary) !important;
+  box-shadow: 0 0 0 2px var(--primary-subtle) !important;
+}
+.form-input:hover:not(:focus), .form-select:hover:not(:focus), .form-textarea:hover:not(:focus) {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Base structural improvements */
+h1, h2, h3, h4 {
+  letter-spacing: -0.02em;
+}
+
+/* Modals */
+.modal-overlay, div[style*="background: rgba(0, 0, 0, 0.6)"] {
+  backdrop-filter: blur(4px) !important;
+  background-color: rgba(0,0,0,0.4) !important;
+}
+.modal-content, div[style*="background: var(--bg-card)"][style*="border-radius: 12px"] {
+  border-radius: 8px !important;
+  border: 1px solid var(--border-medium) !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Cards */
+div[style*="background: var(--bg-card)"] {
+  border-radius: 8px !important;
+  border: 1px solid var(--border) !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2) !important;
+}
+
+
+/* Fallback for inline buttons */
+button[style*="background: var(--primary)"] {
+  background-color: var(--primary) !important;
+  border-radius: 6px !important;
+  transition: all 0.2s ease !important;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1) !important;
+  text-shadow: 0 1px 1px rgba(0,0,0,0.1) !important;
+}
+button[style*="background: var(--primary)"]:hover:not(:disabled) {
+  background-color: var(--primary-hover) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.15) !important;
+}

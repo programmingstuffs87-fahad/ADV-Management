@@ -1,0 +1,25 @@
+export { clientService } from '../../../electron/main/clients/client.service.js';
+export { caseService } from '../../../electron/main/cases/case.service.js';
+export { hearingService } from '../../../electron/main/hearings/hearing.service.js';
+export { taskService } from '../../../electron/main/tasks/task.service.js';
+export { documentService } from '../../../electron/main/documents/document.service.js';
+export { financeService } from '../../../electron/main/finance/finance.service.js';
+export { teamService } from '../../../electron/main/team/team.service.js';
+export { rolesService } from '../../../electron/main/roles/roles.service.js';
+export { settingsService } from '../../../electron/main/settings/settings.service.js';
+export { auditService } from '../../../electron/main/audit/audit.service.js';
+export { dashboardService } from '../../../electron/main/dashboard/dashboard.service.js';
+export { searchService } from '../../../electron/main/search/search.service.js';
+export { timelineService } from '../../../electron/main/timeline/timeline.service.js';
+export { reportsService } from '../../../electron/main/reports/reports.service.js';
+export { backupService } from '../../../electron/main/backup/backup.service.js';
+export { courtService } from '../../../electron/main/courts/court.service.js';
+export { judgeService } from '../../../electron/main/judges/judge.service.js';
+export { ocrService } from '../../../electron/main/ocr/ocr.service.js';
+export { communicationService } from '../../../electron/main/communications/communication.service.js';
+export { templateService } from '../../../electron/main/communications/template.service.js';
+export { aiService } from '../../../electron/main/ai/ai.service.js';
+export { notificationService } from '../../../electron/main/notifications/notification.service.js';
+export { authService, authStorage } from '../../../electron/main/auth/service.js';
+export { logger } from '../../../electron/main/logger.js';
+

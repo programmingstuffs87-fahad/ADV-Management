@@ -1,0 +1,55 @@
+import { Router } from 'express';
+import { healthRouter } from './health.routes.js';
+import { authRouter } from './auth.routes.js';
+import { clientsRouter } from './clients.routes.js';
+import { casesRouter } from './cases.routes.js';
+import { hearingsRouter } from './hearings.routes.js';
+import { tasksRouter } from './tasks.routes.js';
+import { documentsRouter } from './documents.routes.js';
+import { financeRouter } from './finance.routes.js';
+import { teamRouter } from './team.routes.js';
+import { rolesRouter } from './roles.routes.js';
+import { settingsRouter } from './settings.routes.js';
+import { auditRouter } from './audit.routes.js';
+import { notificationsRouter } from './notifications.routes.js';
+import { dashboardRouter } from './dashboard.routes.js';
+import { searchRouter } from './search.routes.js';
+import { timelineRouter } from './timeline.routes.js';
+import { reportsRouter } from './reports.routes.js';
+import { backupRouter } from './backup.routes.js';
+import { courtsRouter } from './courts.routes.js';
+import { judgesRouter } from './judges.routes.js';
+import { ocrRouter } from './ocr.routes.js';
+import { communicationsRouter } from './communications.routes.js';
+import { aiRouter } from './ai.routes.js';
+
+export const apiRouter = Router();
+
+apiRouter.use('/health', healthRouter);
+apiRouter.use('/auth', authRouter);
+apiRouter.use('/clients', clientsRouter);
+apiRouter.use('/cases', casesRouter);
+apiRouter.use('/hearings', hearingsRouter);
+apiRouter.use('/tasks', tasksRouter);
+apiRouter.use('/documents', documentsRouter);
+apiRouter.use('/finance', financeRouter);
+apiRouter.use('/team', teamRouter);
+apiRouter.use('/users', teamRouter);
+apiRouter.use('/roles', rolesRouter);
+apiRouter.use('/settings', settingsRouter);
+apiRouter.use('/audit', auditRouter);
+apiRouter.use('/audit-logs', auditRouter);
+apiRouter.use('/notifications', notificationsRouter);
+apiRouter.use('/dashboard', dashboardRouter);
+apiRouter.use('/search', searchRouter);
+apiRouter.use('/timeline', timelineRouter);
+apiRouter.use('/reports', reportsRouter);
+apiRouter.use('/backup', backupRouter);
+apiRouter.use('/backups', backupRouter);
+apiRouter.use('/courts', courtsRouter);
+apiRouter.use('/judges', judgesRouter);
+apiRouter.use('/ocr', ocrRouter);
+apiRouter.use('/communications', communicationsRouter);
+apiRouter.use('/ai', aiRouter);
+
+
